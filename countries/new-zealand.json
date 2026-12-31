@@ -1,0 +1,309 @@
+{
+  "id": "new-zealand",
+  "name": "New Zealand",
+  "page": "https://autoexport.jp/tools/import-rules/new-zealand",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/new-zealand",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-25",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "export-certificate",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Original Japanese export certificate",
+      "text": "The original export certificate from MLIT with the type designation number TDN and model code, or a completion inspection certificate. For mini vehicles of 660 cc or less, the export certificate comes from the Light Motor Vehicle Inspection Organisation. Documents showing the previous registration and the ownership trail go with it. Without a TDN the car needs a statement of compliance or an exemption arranged through the entry certifier.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "frontal-impact",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Frontal impact standard",
+      "text": "Cars made in Japan for the Japanese market from 1 January 1996 comply, mini cars under 660 cc from 1 July 2000. An export certificate with a five-digit TDN is the proof. Without that proof the car needs a statement of compliance.",
+      "appliesTo": "Passenger car, under 20 years old on arrival",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "age": {
+          "under": 20,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Land Transport Rule: Frontal Impact 2001, as at 1 May 2021",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/frontal-impact-2001-as-at-1-may-2021.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "emissions",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Exhaust emissions code",
+      "text": "The proof is the three-character emissions code at the start of the model code on the export certificate. Petrol and hybrid cars need a code that starts with 3 to 7, or with D if first registered from 1 January 2012. Diesel cars need a code that starts with 3 to 7 or with F, L, M, Q or R. Without such a code, other evidence such as a statement of compliance is needed.",
+      "appliesTo": "Under 20 years old on arrival",
+      "when": {
+        "age": {
+          "under": 20,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Land Transport Rule: Vehicle Exhaust Emissions 2007, as at 30 May 2025",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/vehicle-exhaust-emissions-2007-as-at-30-may-2025.pdf",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "stability-control",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Electronic stability control ESC",
+      "text": "Used cars and goods vehicles up to 3,500 kg must be fitted with electronic stability control.",
+      "appliesTo": "Under 20 years old on arrival",
+      "when": {
+        "age": {
+          "under": 20,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Land Transport Rule: Light-vehicle Brakes 2002, as at 3 November 2025",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/light-vehicle-brakes-2002-as-at-3-november-2025.pdf",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "over-twenty-years",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Exempt from three standards",
+      "text": "A vehicle first registered 20 years or more before its entry certification is exempt from the frontal impact, exhaust emissions and electronic stability control standards.",
+      "appliesTo": "20 years old or more on arrival",
+      "when": {
+        "age": {
+          "from": 20,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Exceptions to the standards",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/vehicle-types/vehicle-classes-and-standards/exceptions-to-the-standards",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Land Transport Rule: Vehicle Exhaust Emissions 2007, as at 30 May 2025",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/vehicle-exhaust-emissions-2007-as-at-30-may-2025.pdf",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Land Transport Rule: Frontal Impact 2001, as at 1 May 2021",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/frontal-impact-2001-as-at-1-may-2021.pdf",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Land Transport Rule: Light-vehicle Brakes 2002, as at 3 November 2025",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/light-vehicle-brakes-2002-as-at-3-november-2025.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "cleaning-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Cleaning and border inspection in Japan",
+      "text": "Used vehicles from Japan are cleaned by a system that the Ministry for Primary Industries MPI has approved. The same organisation carries out the border inspection for the transport agency and records any damage.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Steps to importing vehicles, machinery, or parts",
+          "publisher": "Ministry for Primary Industries",
+          "url": "https://www.mpi.govt.nz/import/vehicles-machinery-parts/steps-to-importing-vehicles-machinery-or-equipment",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "3: Border inspection",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/3-border-inspection",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "customs-biosecurity",
+      "kind": "step",
+      "stage": "arrival",
+      "title": "Customs and biosecurity clearance",
+      "text": "Customs and biosecurity clear the vehicle before entry certification.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The importing process - what you need to do",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/the-importing-process-what-you-need-to-do",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "entry-certification",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Entry certification",
+      "text": "An entry certifier checks the vehicle and its evidence and lists any repairs needed. Major damage may first need a repair certifier.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The importing process - what you need to do",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/the-importing-process-what-you-need-to-do",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "border-damage",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Damage recorded at the border",
+      "text": "Structural damage or deterioration seen at the border inspection is recorded on the Motor Vehicle Register. Before any repair, the entry certifier decides whether the record can be removed or a specialist repair certifier has to approve the repair.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Written-off and damaged vehicles",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/choosing-the-right-vehicle/recalls-and-damaged-vehicles/written-off-and-damaged-vehicles",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "clean-car-standard",
+      "kind": "step",
+      "stage": "registration",
+      "topic": "tax",
+      "title": "Clean Car Standard charge or credit",
+      "text": "A charge is paid or a credit received through the importer’s online Clean Car Standard account.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The importing process - what you need to do",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/the-importing-process-what-you-need-to-do",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    },
+    {
+      "id": "register-licence",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Register and licence",
+      "text": "The vehicle is registered and licensed for use on the road.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The importing process - what you need to do",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/the-importing-process-what-you-need-to-do",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2028-07-01",
+      "added": "2026-12-25",
+      "title": "New Zealand: stricter emissions codes for used cars",
+      "text": "For used cars inspected at the border from 1 July 2028, petrol cars need the emissions code 6AA, 6BA, 6LA, 5AA, 5BA or 5LA, and diesel cars a code that starts with 3 to 7, or other evidence such as a statement of compliance. Vehicles manufactured or first registered 20 years or more before their entry certification stay exempt.",
+      "sources": [
+        {
+          "title": "Land Transport Rule: Vehicle Exhaust Emissions 2007, as at 30 May 2025",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/assets/resources/rules/docs/vehicle-exhaust-emissions-2007-as-at-30-may-2025.pdf",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Used vehicles from Japan",
+          "publisher": "NZ Transport Agency Waka Kotahi",
+          "url": "https://www.nzta.govt.nz/vehicles/importing-a-vehicle/2-complying-with-vehicle-standards-and-providing-evidence/used-vehicles-from-japan",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/new-zealand"
+    }
+  ]
+}

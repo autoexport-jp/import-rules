@@ -1,0 +1,126 @@
+{
+  "id": "sri-lanka",
+  "name": "Sri Lanka",
+  "page": "https://autoexport.jp/tools/import-rules/sri-lanka",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/sri-lanka",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture",
+    "to": "shipment"
+  },
+  "rules": [
+    {
+      "id": "three-years",
+      "kind": "limit",
+      "title": "Cars: no more than 3 years old",
+      "text": "A used car must not be more than 3 years old. The age runs from the date it was made to the date of the bill of lading.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Under 3 years old when shipped",
+      "require": {
+        "age": {
+          "under": 3,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Gazette 2421/04, Imports and Exports (Control) Regulations",
+          "publisher": "Government of Sri Lanka",
+          "url": "https://www.documents.gov.lk/view/extra-gazettes/2025/1/2421-04_E.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/sri-lanka"
+    },
+    {
+      "id": "goods-vehicles",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Goods vehicles",
+      "text": "Most light goods vehicles must not be more than 4 years old. The limit for heavier and special types is different.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Gazette 2421/04, Imports and Exports (Control) Regulations",
+          "publisher": "Government of Sri Lanka",
+          "url": "https://www.documents.gov.lk/view/extra-gazettes/2025/1/2421-04_E.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/sri-lanka"
+    },
+    {
+      "id": "importer-limits",
+      "kind": "step",
+      "stage": "before-shipping",
+      "title": "Who may import",
+      "text": "Importers registered with the Department of Motor Traffic may bring in the number they need. Any other importer may bring in one vehicle every 12 months.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Gazette 2421/04, Imports and Exports (Control) Regulations",
+          "publisher": "Government of Sri Lanka",
+          "url": "https://www.documents.gov.lk/view/extra-gazettes/2025/1/2421-04_E.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/sri-lanka"
+    },
+    {
+      "id": "pre-shipment-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Inspection before shipping",
+      "text": "An authorised inspector, such as JAAI or JEVIC for vehicles from Japan, inspects the car before shipping. The certificate goes with the cancelled registration and its English translation to the bank and to customs.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Gazette 1804/17, pre-shipment inspection",
+          "publisher": "Sri Lanka Customs",
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2025/05/1804_17-Preshipment-Inspection_250501_115556.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/sri-lanka"
+    },
+    {
+      "id": "register-ninety-days",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Registration within 90 days",
+      "text": "The vehicle is registered within 90 days of the bill of entry. After that, 3% of the CIF value is charged each month, up to 45%.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Gazette 2421/04, Imports and Exports (Control) Regulations",
+          "publisher": "Government of Sri Lanka",
+          "url": "https://www.documents.gov.lk/view/extra-gazettes/2025/1/2421-04_E.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/sri-lanka"
+    }
+  ],
+  "changes": []
+}

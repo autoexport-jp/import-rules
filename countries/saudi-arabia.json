@@ -1,0 +1,184 @@
+{
+  "id": "saudi-arabia",
+  "name": "Saudi Arabia",
+  "page": "https://autoexport.jp/tools/import-rules/saudi-arabia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/saudi-arabia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "model-year"
+  },
+  "rules": [
+    {
+      "id": "left-hand-drive",
+      "kind": "limit",
+      "title": "Left-hand drive only",
+      "text": "Used vehicles with right-hand drive may not be imported under Article 2 of the Technical Regulation for Used Imported Vehicles. The regulation does not cover electric vehicles and plug-in hybrids.",
+      "appliesTo": "Petrol or diesel or hybrid",
+      "when": {
+        "fuel": [
+          "petrol",
+          "diesel",
+          "hybrid"
+        ]
+      },
+      "requires": "Left-hand drive",
+      "require": {
+        "drive": [
+          "left"
+        ]
+      },
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "title": "Technical Regulation for Used Imported Vehicles",
+          "publisher": "Umm al-Qura, the official gazette",
+          "url": "https://www.uqn.gov.sa/details?p=17922",
+          "checked": "2026-12-26"
+        },
+        {
+          "title": "Amendment of 9 June 2023: electric vehicles excluded",
+          "publisher": "Umm al-Qura, the official gazette",
+          "url": "https://www.uqn.gov.sa/details?p=23053",
+          "checked": "2026-12-26"
+        },
+        {
+          "title": "Technical Regulation for Electric Vehicles",
+          "publisher": "Saudi Standards, Metrology and Quality Organization",
+          "url": "https://www.saso.gov.sa/ar/Laws-And-Regulations/Technical_regulations/Documents/Technical-Regulation-for-Electric-Vehicles-Version-3.pdf",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "five-years",
+      "kind": "limit",
+      "title": "Cars: model year no more than 5 years back",
+      "text": "Cars may be up to 5 model years old, not counting the current year.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Model year no more than 5 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 6,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "commercial-age",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Commercial vehicles",
+      "text": "Buses and light transport vehicles up to 3.5 tonnes may be up to 5 model years old, not counting the current year. Trucks over 3.5 tonnes may be up to 5 years old, counted from January of the year they were made.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "no-steering-conversion",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "No converted steering",
+      "text": "A vehicle whose steering was changed from right to left may not be imported.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "no-salvage",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "No salvage, taxi or police vehicles",
+      "text": "Vehicles that have been in a flood, fire, rollover or accident, vehicles that have had structural damage, and former taxis and police cars may not be imported. The customs inspection decides.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "no-outer-damage",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "No damage to the outer body",
+      "text": "A vehicle with damage to its outer body may not be imported, unless the damage happened at the port of arrival and a certificate proves it.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    },
+    {
+      "id": "energy-efficiency",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Energy efficiency",
+      "text": "The vehicle has to conform to the energy efficiency certificate, checked on the website of the Saudi Standards, Metrology and Quality Organization SASO.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import vehicles",
+          "publisher": "Zakat, Tax and Customs Authority",
+          "url": "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saudi-arabia"
+    }
+  ],
+  "changes": []
+}

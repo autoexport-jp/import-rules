@@ -1,0 +1,140 @@
+{
+  "id": "kenya",
+  "name": "Kenya",
+  "page": "https://autoexport.jp/tools/import-rules/kenya",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/kenya",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-19",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "Only right-hand drive used vehicles may be imported.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Notice to importers of used (second-hand) motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2023/12/NOTICE-TO-IMPORTERS-OF-USED-SECONDHAND-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/kenya"
+    },
+    {
+      "id": "eight-years",
+      "kind": "limit",
+      "title": "8 years from first registration",
+      "text": "A used vehicle may be no more than 8 years old, and the year of first registration counts as the first year, as KS 1515:2000 sets out. The year that counts is the year the vehicle arrives at the port.",
+      "requires": "First registered no more than 7 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 8,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Public notice: validation of used motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2025/07/PUBLIC-NOTICE-VALIDATION-OF-USED-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Notice to importers of used (second-hand) motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2023/12/NOTICE-TO-IMPORTERS-OF-USED-SECONDHAND-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/kenya"
+    },
+    {
+      "id": "certificate-of-roadworthiness",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Certificate of Roadworthiness from QISJ",
+      "text": "Vehicles from Japan are inspected before shipment by Quality Inspection Services Inc. Japan QISJ, which issues the Certificate of Roadworthiness for KEBS.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Public notice: renewal of QISJ contract",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2026/05/PUBLIC-NOTICE-RENEWAL-OF-QISJ-CONTACT.pdf",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Notice to importers of used (second-hand) motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2023/12/NOTICE-TO-IMPORTERS-OF-USED-SECONDHAND-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/kenya"
+    },
+    {
+      "id": "destination-inspection",
+      "kind": "inspection",
+      "stage": "arrival",
+      "title": "KEBS destination inspection",
+      "text": "KEBS inspects used vehicles again on arrival. A vehicle that does not comply is rejected at the importer’s cost.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Public notice: validation of used motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2025/07/PUBLIC-NOTICE-VALIDATION-OF-USED-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Notice to importers of used (second-hand) motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2023/12/NOTICE-TO-IMPORTERS-OF-USED-SECONDHAND-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/kenya"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-01",
+      "added": "2026-12-19",
+      "title": "Kenya: first registration 2020 or later",
+      "text": "From 1 January 2027 a used vehicle arriving in Kenya must have a year of first registration of 2020 or later. Vehicles first registered in 2019 must arrive by 31 December 2026.",
+      "sources": [
+        {
+          "title": "Public notice: validation of used motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2025/07/PUBLIC-NOTICE-VALIDATION-OF-USED-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Notice to importers of used (second-hand) motor vehicles",
+          "publisher": "Kenya Bureau of Standards",
+          "url": "https://www.kebs.org/wp-content/uploads/2023/12/NOTICE-TO-IMPORTERS-OF-USED-SECONDHAND-MOTOR-VEHICLES.pdf",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/kenya"
+    }
+  ]
+}

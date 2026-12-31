@@ -1,0 +1,141 @@
+{
+  "id": "malta",
+  "name": "Malta",
+  "page": "https://autoexport.jp/tools/import-rules/malta",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/malta",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "sva-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Single Vehicle Approval SVA",
+      "text": "A used vehicle from outside the EU needs an SVA certificate that also states its CO2 emissions. Used cars for Malta are inspected in Japan before shipping under the scheme of the Vehicle Certification Agency VCA.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle: documents required",
+          "publisher": "Transport Malta",
+          "url": "https://www.transport.gov.mt/land/registering-and-licensing-a-motor-vehicle/registering-a-vehicle-documents-required-3586",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "SVA Scheme for Malta",
+          "publisher": "Vehicle Certification Agency",
+          "url": "https://www.vehicle-certification-agency.gov.uk/other-certification/sva-scheme-for-malta",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    },
+    {
+      "id": "mileage-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Mileage certificate",
+      "text": "Cars and light goods vehicles need a mileage certificate from JEVIC.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle: documents required",
+          "publisher": "Transport Malta",
+          "url": "https://www.transport.gov.mt/land/registering-and-licensing-a-motor-vehicle/registering-a-vehicle-documents-required-3586",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    },
+    {
+      "id": "customs-release",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Customs release",
+      "text": "The customs entry forms are marked “Goods released”, show the chassis number and confirm that duty and VAT are paid.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle: documents required",
+          "publisher": "Transport Malta",
+          "url": "https://www.transport.gov.mt/land/registering-and-licensing-a-motor-vehicle/registering-a-vehicle-documents-required-3586",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    },
+    {
+      "id": "register-thirty-days",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Inspection and registration within 30 days",
+      "text": "Transport Malta inspects the vehicle by appointment. Inspection and registration are done within 30 days of arrival. After that a fine of €30 a day may apply.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle: documents required",
+          "publisher": "Transport Malta",
+          "url": "https://www.transport.gov.mt/land/registering-and-licensing-a-motor-vehicle/registering-a-vehicle-documents-required-3586",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    },
+    {
+      "id": "damage-history",
+      "kind": "requirement",
+      "stage": "registration",
+      "title": "Damage beyond repair in the car’s history",
+      "text": "Transport Malta may refuse to register a used vehicle whose recorded history shows that it suffered damage beyond repair.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "SOPV 02: Registering and licensing of new and used motor vehicles, version 38",
+          "publisher": "Transport Malta",
+          "url": "https://www.transport.gov.mt/land/downloads-eforms/vehicles/sopv-02-registering-licensing-of-new-used-motor-vehicles-3944",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malta"
+    }
+  ],
+  "changes": []
+}

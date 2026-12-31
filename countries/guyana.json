@@ -1,0 +1,167 @@
+{
+  "id": "guyana",
+  "name": "Guyana",
+  "page": "https://autoexport.jp/tools/import-rules/guyana",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/guyana",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-24",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "inspection-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Inspection certificate from AutoTerminal Japan",
+      "text": "Every used vehicle needs an inspection certificate from AutoTerminal Japan Ltd, issued in Japan. Without it customs may refuse the declaration or hold the car.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Inspection certificate requirement",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://www.gra.gov.gy/?p=15593",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "no-age-limit",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "No age limit",
+      "text": "A car over 8 years old may be imported since 1 October 2020.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Import of vehicles over eight years old",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://www.gra.gov.gy/?p=6493",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "bill-of-lading-details",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Bill of lading with the details of the car",
+      "text": "The bill of lading states the chassis number, engine number, make, year and colour, and that the car is used.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Import of vehicles over eight years old",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://www.gra.gov.gy/?p=6493",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "customs-declaration",
+      "kind": "step",
+      "stage": "arrival",
+      "title": "Customs declaration",
+      "text": "The declaration goes in with the bill of lading, the invoice, the buyer’s taxpayer number TIN and the inspection certificate. The authority advises using a licensed customs broker.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle: duties and taxes",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://gra.gov.gy/business/customs-and-trade/imports/motor-vehicle/",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Inspection certificate requirement",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://www.gra.gov.gy/?p=15593",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "tax-four-years",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "4 years and older: excise only",
+      "text": "A petrol car up to 1,500 cc pays a flat G$800,000. Up to 1,800 cc the excise is (CIF + US$6,000) × 30% + US$6,000, and it rises with the engine size. There is no customs duty or VAT.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle: duties and taxes",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://gra.gov.gy/business/customs-and-trade/imports/motor-vehicle/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "tax-under-four-years",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Under 4 years: duty, excise and VAT",
+      "text": "A petrol car up to 1,500 cc pays customs duty of 35%. Above 1,500 cc it pays duty of 45%, excise of 10% to 140% and VAT of 14%. A hybrid up to 2,000 cc is free of VAT.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle: duties and taxes",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://gra.gov.gy/business/customs-and-trade/imports/motor-vehicle/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "tax-electric",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Electric cars: 0%",
+      "text": "An electric car of any age pays no customs duty, excise or VAT.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle: duties and taxes",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://gra.gov.gy/business/customs-and-trade/imports/motor-vehicle/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    },
+    {
+      "id": "registration",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Registration at the Licence Revenue Office",
+      "text": "The office asks for the invoice, the bill of lading, the customs papers and an official translation of the Japanese registration or its cancellation. It checks the engine and chassis numbers and the window tint.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Register your motor vehicle",
+          "publisher": "Guyana Revenue Authority",
+          "url": "https://gra.gov.gy/vehicles/register-your-motor-vehicle/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/guyana"
+    }
+  ],
+  "changes": []
+}

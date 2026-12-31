@@ -1,0 +1,119 @@
+{
+  "id": "germany",
+  "name": "Germany",
+  "page": "https://autoexport.jp/tools/import-rules/germany",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/germany",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "customs-proof",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Proof of customs clearance",
+      "text": "The registration office asks for the proof that the vehicle from outside the EU has cleared customs.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle imported from abroad",
+          "publisher": "City of Munich",
+          "url": "https://stadt.muenchen.de/service/en-GB/info/registering-a-vehicle-imported-from-abroad/10425288/n0/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/germany"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/germany"
+    },
+    {
+      "id": "full-report",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Full report under § 21 StVZO",
+      "text": "A vehicle without EU type approval needs a full expert report under § 21 StVZO. One with a certificate of conformity CoC from the maker needs that and a new main inspection under § 29 StVZO.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle imported from abroad",
+          "publisher": "City of Munich",
+          "url": "https://stadt.muenchen.de/service/en-GB/info/registering-a-vehicle-imported-from-abroad/10425288/n0/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/germany"
+    },
+    {
+      "id": "identification",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Vehicle identification",
+      "text": "A vehicle from outside the EU is identified before it is registered. The § 21 report or a passed main inspection can replace this step.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle imported from abroad",
+          "publisher": "City of Munich",
+          "url": "https://stadt.muenchen.de/service/en-GB/info/registering-a-vehicle-imported-from-abroad/10425288/n0/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/germany"
+    },
+    {
+      "id": "registration-papers",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Papers for registration",
+      "text": "The original Japanese vehicle documents, proof that the car has been deregistered, the purchase contract or original invoice, and the German insurance confirmation eVB.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registering a vehicle imported from abroad",
+          "publisher": "City of Munich",
+          "url": "https://stadt.muenchen.de/service/en-GB/info/registering-a-vehicle-imported-from-abroad/10425288/n0/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/germany"
+    }
+  ],
+  "changes": []
+}

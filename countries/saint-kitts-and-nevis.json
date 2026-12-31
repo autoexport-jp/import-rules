@@ -1,0 +1,55 @@
+{
+  "id": "saint-kitts-and-nevis",
+  "name": "St. Kitts and Nevis",
+  "page": "https://autoexport.jp/tools/import-rules/saint-kitts-and-nevis",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/saint-kitts-and-nevis",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "eaa-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Certificate of Conformity from EAA",
+      "text": "Every used vehicle shipped from Japan needs a certificate from EAA Company Limited, which inspects its roadworthiness, exhaust emissions and radiation.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Notice: EAA pre-shipment verification",
+          "publisher": "St. Kitts and Nevis Information Service",
+          "url": "https://www.sknis.gov.kn/2023/11/28/notice-eaa-pre-shipment-verification",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saint-kitts-and-nevis"
+    },
+    {
+      "id": "age-and-steering",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "No age limit, either steering side",
+      "text": "The certificate is given to cars and commercial vehicles of any age, with the steering wheel on the right or on the left.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Notice: EAA pre-shipment verification",
+          "publisher": "St. Kitts and Nevis Information Service",
+          "url": "https://www.sknis.gov.kn/2023/11/28/notice-eaa-pre-shipment-verification",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/saint-kitts-and-nevis"
+    }
+  ],
+  "changes": []
+}

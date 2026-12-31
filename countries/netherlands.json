@@ -1,0 +1,150 @@
+{
+  "id": "netherlands",
+  "name": "Netherlands",
+  "page": "https://autoexport.jp/tools/import-rules/netherlands",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/netherlands",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "noise-level",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Noise level",
+      "text": "Noise is a frequent reason for the RDW to reject a vehicle from outside the EU. The right exhaust and air filter have to be fitted, and some vehicles need European software.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Getting a car, motorcycle or moped from outside the EU approved",
+          "publisher": "RDW",
+          "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    },
+    {
+      "id": "customs-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Import duty and VAT",
+      "text": "Import duty and VAT are paid, and the vehicle is declared to customs before the RDW appointment.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Getting a car, motorcycle or moped from outside the EU approved",
+          "publisher": "RDW",
+          "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    },
+    {
+      "id": "rdw-inspection",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "RDW inspection in Lelystad",
+      "text": "The RDW identifies the vehicle, checks it against the requirements and drives it on the test track. The date of first registration decides which technical requirements apply.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Getting a car, motorcycle or moped from outside the EU approved",
+          "publisher": "RDW",
+          "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Importing a car for business use",
+          "publisher": "Business.gov.nl",
+          "url": "https://business.gov.nl/international/import/importing-a-car-for-business-use/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    },
+    {
+      "id": "damage-repairs",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Repairs after serious damage",
+      "text": "After water damage or other serious damage, an inspection station has to approve the repairs once the vehicle has been tested. The Dutch registration number follows only then.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Getting a car, motorcycle or moped from outside the EU approved",
+          "publisher": "RDW",
+          "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    },
+    {
+      "id": "bpm",
+      "kind": "step",
+      "stage": "registration",
+      "topic": "tax",
+      "title": "BPM tax",
+      "text": "After the RDW approves the vehicle, a BPM return is filed with the Tax Administration for cars and for commercial vehicles up to 3,500 kg. The registration certificate follows.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Getting a car, motorcycle or moped from outside the EU approved",
+          "publisher": "RDW",
+          "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Importing a car for business use",
+          "publisher": "Business.gov.nl",
+          "url": "https://business.gov.nl/international/import/importing-a-car-for-business-use/",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/netherlands"
+    }
+  ],
+  "changes": []
+}

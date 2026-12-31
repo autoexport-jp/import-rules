@@ -1,0 +1,429 @@
+{
+  "id": "trinidad-and-tobago",
+  "name": "Trinidad and Tobago",
+  "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/trinidad-and-tobago",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ],
+    "fuel": [
+      "petrol",
+      "diesel",
+      "hybrid"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "petrol-eight-years",
+      "kind": "limit",
+      "title": "Petrol: no more than 8 years old",
+      "text": "A petrol car must be no more than 8 years from the year it was made when it is imported.",
+      "appliesTo": "Passenger car, petrol",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "petrol"
+        ]
+      },
+      "requires": "Made no more than 8 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 9,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "diesel-eight-years",
+      "kind": "limit",
+      "title": "Diesel: no more than 8 years, counting the year it was made",
+      "text": "A diesel or CNG car must be no more than 8 years old when it is imported. The year it was made counts as the first year.",
+      "appliesTo": "Passenger car, diesel",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "diesel"
+        ]
+      },
+      "requires": "Made no more than 7 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 8,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Declaration for the import licence, August 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/08/Declaration-Amended-August-2026.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "hybrid-three-years",
+      "kind": "limit",
+      "title": "Hybrid: no more than 3 years old",
+      "text": "A hybrid car must be no more than 3 years from the year it was made.",
+      "appliesTo": "Passenger car, hybrid",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "hybrid"
+        ]
+      },
+      "requires": "Made no more than 3 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 4,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Declaration for the import licence, August 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/08/Declaration-Amended-August-2026.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "petrol-eighth-year",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Petrol cars exactly 8 years old: ask first",
+      "text": "The licence declaration of August 2026 counts the year the car was made as the first of the 8 years. Confirm with the Trade Licence Unit before you buy a car made 8 years ago.",
+      "appliesTo": "Passenger car, petrol, made at least 8 years before the year of arrival",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "petrol"
+        ],
+        "age": {
+          "from": 8,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Declaration for the import licence, August 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/08/Declaration-Amended-August-2026.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "electric-cars",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Electric cars: confirm the age limit",
+      "text": "The guide of 2026 allows 2 years from the year of manufacture and the licence declaration of August 2026 allows 8. Confirm with the Trade Licence Unit before you buy.",
+      "appliesTo": "Passenger car, electric",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "electric"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Declaration for the import licence, August 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/08/Declaration-Amended-August-2026.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "Left-hand drive vehicles may not be imported, except in the cases listed in section 45(2) of the Customs Act.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "import-licence",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Import licence before shipping",
+      "text": "The importer applies on TTBizLink and gets the import licence before the vehicle is shipped. It is valid until the end of the calendar year. Shipping without it can lead to a fine or the loss of the vehicle.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Declaration for the import licence, August 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/08/Declaration-Amended-August-2026.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "who-may-import",
+      "kind": "step",
+      "stage": "before-shipping",
+      "title": "Who may import",
+      "text": "A company that sells used right-hand drive cars registers with the Ministry as a dealer. A private person may import one car every 4 years.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "papers-with-car",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Cancelled registration and proof of age",
+      "text": "The car comes with a stamped certificate that its registration was cancelled, showing the engine and chassis numbers, and a document that proves the year it was made.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "refrigerant",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Ozone-friendly air conditioning",
+      "text": "The air conditioning has to use an ozone-friendly refrigerant.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "structurally-sound",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Structurally sound",
+      "text": "The structure of the car has to be sound when it arrives.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "transport-inspection",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Inspection before registration",
+      "text": "The Transport Commissioner inspects the vehicle and certifies that it is roadworthy before it is registered.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Guidelines for individuals who order their own vehicles, 2026",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/wp-content/uploads/2026/05/Personal-Vehicles-2026-Web.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    },
+    {
+      "id": "commercial-age",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Pickups, panel vans and trucks",
+      "text": "A commercial vehicle has to be no more than 10 years from the year it was made and needs an import licence of its own.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Trade Licence Unit: importing vehicles",
+          "publisher": "Ministry of Trade, Investment and Tourism",
+          "url": "https://tradeind.gov.tt/tlu/",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/trinidad-and-tobago"
+    }
+  ],
+  "changes": []
+}

@@ -1,0 +1,110 @@
+{
+  "id": "canada",
+  "name": "Canada",
+  "page": "https://autoexport.jp/tools/import-rules/canada",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/canada",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "fifteen-years",
+      "kind": "limit",
+      "title": "At least 15 years old",
+      "text": "A used vehicle made for the Japanese market may be imported once it is 15 years old, counted from the month and year it was made. Exceptions such as settlers’ own cars are not covered here.",
+      "requires": "15 years old or more on arrival",
+      "require": {
+        "age": {
+          "from": 15,
+          "basis": "month-year"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Memorandum D9-1-11: Importation of Used or Second Hand Motor Vehicles",
+          "publisher": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-11-eng.html",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Memorandum D19-12-1: Importation of Vehicles",
+          "publisher": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/canada"
+    },
+    {
+      "id": "proof-of-age",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Proof of the month and year it was made",
+      "text": "The age is checked against the markings on the vehicle. The model year alone is not enough, and a vehicle without identification markings is refused.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Memorandum D9-1-11: Importation of Used or Second Hand Motor Vehicles",
+          "publisher": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-11-eng.html",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Memorandum D19-12-1: Importation of Vehicles",
+          "publisher": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/canada"
+    },
+    {
+      "id": "form-one",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Form 1",
+      "text": "The entry is recorded on Form 1 as a vehicle that does not have to enter the Registrar of Imported Vehicles programme.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Memorandum D19-12-1: Importation of Vehicles",
+          "publisher": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/canada"
+    },
+    {
+      "id": "province-licence",
+      "kind": "note",
+      "stage": "registration",
+      "title": "Ask your province first",
+      "text": "Some provinces do not license right-hand drive vehicles or certain vehicles with a salvage brand, even once repaired. Check with your provincial or territorial licensing department before you buy.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Importing Older Vehicles into Canada",
+          "publisher": "Transport Canada",
+          "url": "https://tc.canada.ca/en/road-transportation/importing-vehicle/importing-older-vehicles-canada",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/canada"
+    }
+  ],
+  "changes": []
+}

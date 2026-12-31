@@ -1,0 +1,171 @@
+{
+  "id": "uganda",
+  "name": "Uganda",
+  "page": "https://autoexport.jp/tools/import-rules/uganda",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/uganda",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "fifteen-years",
+      "kind": "limit",
+      "title": "Under 15 years old",
+      "text": "A car that is 15 years old or more from the date it was made may not be imported.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Under 15 years old on arrival",
+      "require": {
+        "age": {
+          "under": 15,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Traffic and Road Safety Act, 1998 (Amendment) Act, 2018",
+          "publisher": "Parliament of Uganda",
+          "url": "https://bills.parliament.ug/attachments/Traffic%20and%20Road%20Act,%201998%20(Amendment)%20Act,%202018.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: used motor vehicles",
+          "publisher": "Uganda Revenue Authority",
+          "url": "https://ura.go.ug/?p=36256",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    },
+    {
+      "id": "certificate-of-roadworthiness",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Certificate of Roadworthiness CRW",
+      "text": "A used vehicle is inspected in Japan before shipping by a company appointed by the Uganda National Bureau of Standards UNBS. The company issues the Certificate of Roadworthiness, which goes with the vehicle.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The Uganda National Bureau of Standards (Inspection and Clearance of Imports) Regulations, 2021",
+          "publisher": "Uganda Trade Portal",
+          "url": "https://ugandatrades.go.ug/media/UNBS%20Inspection%20and%20Clearance%20of%20Imports%20Regulations,%202021.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    },
+    {
+      "id": "without-certificate",
+      "kind": "inspection",
+      "stage": "arrival",
+      "title": "Without the certificate: inspection and a 15% surcharge",
+      "text": "A vehicle that arrives without the certificate is inspected in Uganda. The importer pays the inspection fee and a surcharge of 15% of the CIF value. A vehicle that fails has to be repaired, destroyed or sent back at the importer’s expense.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The Uganda National Bureau of Standards (Inspection and Clearance of Imports) Regulations, 2021",
+          "publisher": "Uganda Trade Portal",
+          "url": "https://ugandatrades.go.ug/media/UNBS%20Inspection%20and%20Clearance%20of%20Imports%20Regulations,%202021.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    },
+    {
+      "id": "environmental-levy",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Environmental levy from 9 years old: 50%",
+      "text": "A passenger car that is 9 years old or more pays an environmental levy of 50% of its CIF value. The Uganda Revenue Authority collects it before the car is cleared.",
+      "appliesTo": "Passenger car, 9 years old or more on arrival",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "age": {
+          "from": 9,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Traffic and Road Safety Act, 1998 (Amendment) Act, 2018",
+          "publisher": "Parliament of Uganda",
+          "url": "https://bills.parliament.ug/attachments/Traffic%20and%20Road%20Act,%201998%20(Amendment)%20Act,%202018.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: used motor vehicles",
+          "publisher": "Uganda Revenue Authority",
+          "url": "https://ura.go.ug/?p=36256",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    },
+    {
+      "id": "goods-vehicles",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Goods vehicles",
+      "text": "A goods vehicle under 4 tonnes gross weight has to be under 15 years old. One of 4 tonnes or more has no age limit. Both pay an environmental levy of 20% of the CIF value from 9 years old.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Traffic and Road Safety Act, 1998 (Amendment) Act, 2018",
+          "publisher": "Parliament of Uganda",
+          "url": "https://bills.parliament.ug/attachments/Traffic%20and%20Road%20Act,%201998%20(Amendment)%20Act,%202018.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: used motor vehicles",
+          "publisher": "Uganda Revenue Authority",
+          "url": "https://ura.go.ug/?p=36256",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    },
+    {
+      "id": "clearing-agent",
+      "kind": "step",
+      "stage": "arrival",
+      "title": "A licensed clearing agent",
+      "text": "The importer clears the car through a clearing agent licensed by customs. Customs value comes from the authority’s own database of used vehicles, not from the invoice.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Customs questions: used motor vehicles",
+          "publisher": "Uganda Revenue Authority",
+          "url": "https://ura.go.ug/?p=36256",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/uganda"
+    }
+  ],
+  "changes": []
+}

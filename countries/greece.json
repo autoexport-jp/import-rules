@@ -1,0 +1,119 @@
+{
+  "id": "greece",
+  "name": "Greece",
+  "page": "https://autoexport.jp/tools/import-rules/greece",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/greece",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "rules": [
+    {
+      "id": "emissions",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Latest EU emission limits",
+      "text": "A car from outside the EU has to meet the limits of the latest EU exhaust emission directive in force, as built by the maker.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Practical guide to motor vehicle taxation",
+          "publisher": "Independent Authority for Public Revenue AADE",
+          "url": "https://www.aade.gr/sites/default/files/2026-12/xristikos_odigos_forologias_aytokinitwn.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/greece"
+    },
+    {
+      "id": "duty-vat",
+      "kind": "note",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Duty and VAT",
+      "text": "Import duty is 10% of the customs value, except on cars of Japanese origin, and VAT is 24%.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Practical guide to motor vehicle taxation",
+          "publisher": "Independent Authority for Public Revenue AADE",
+          "url": "https://www.aade.gr/sites/default/files/2026-12/xristikos_odigos_forologias_aytokinitwn.pdf",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/greece"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/greece"
+    },
+    {
+      "id": "registration-tax",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Registration tax",
+      "text": "The registration tax is paid with the import declaration, or with a special declaration by the 15th day after the car is released for consumption.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Practical guide to motor vehicle taxation",
+          "publisher": "Independent Authority for Public Revenue AADE",
+          "url": "https://www.aade.gr/sites/default/files/2026-12/xristikos_odigos_forologias_aytokinitwn.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/greece"
+    },
+    {
+      "id": "tax-papers",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Papers for the registration tax",
+      "text": "The invoice or purchase contract, a certificate of conformity or type approval or certificates of the CO₂ emissions and Euro standard, copies of the foreign registration documents, and a signed statement of the mileage.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Practical guide to motor vehicle taxation",
+          "publisher": "Independent Authority for Public Revenue AADE",
+          "url": "https://www.aade.gr/sites/default/files/2026-12/xristikos_odigos_forologias_aytokinitwn.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/greece"
+    }
+  ],
+  "changes": []
+}

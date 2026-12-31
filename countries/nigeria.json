@@ -1,0 +1,97 @@
+{
+  "id": "nigeria",
+  "name": "Nigeria",
+  "page": "https://autoexport.jp/tools/import-rules/nigeria",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/nigeria",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "left-hand-drive",
+      "kind": "limit",
+      "title": "Left-hand drive only",
+      "text": "The import of right-hand drive vehicles is prohibited, and they may not be registered or driven on public roads, under Regulation 128 of the National Road Traffic Regulations 2012.",
+      "requires": "Left-hand drive",
+      "require": {
+        "drive": [
+          "left"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "National Road Traffic Regulations 2012",
+          "publisher": "Federal Road Safety Corps",
+          "url": "https://old.frsc.gov.ng/NATROADTRAFFICREGS2012.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/nigeria"
+    },
+    {
+      "id": "twelve-years",
+      "kind": "limit",
+      "title": "Cars: 12 years old at most",
+      "text": "Used cars more than 12 years from their year of manufacture are on the import prohibition list under HS 8703.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Made no more than 12 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 13,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Prohibition List",
+          "publisher": "Nigeria Customs Service",
+          "url": "https://cms.customs.gov.ng/?p=312",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Prohibited Items",
+          "publisher": "Nigeria Trade Information Portal",
+          "url": "https://tip.nsw.gov.ng/trade-information/prohibited-items",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/nigeria"
+    },
+    {
+      "id": "steering-airbag",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Steering airbag",
+      "text": "A motor vehicle for use on Nigerian roads has to have a steering airbag for the driver.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "National Road Traffic Regulations 2012",
+          "publisher": "Federal Road Safety Corps",
+          "url": "https://old.frsc.gov.ng/NATROADTRAFFICREGS2012.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/nigeria"
+    }
+  ],
+  "changes": []
+}

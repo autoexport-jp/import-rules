@@ -1,0 +1,142 @@
+{
+  "id": "australia",
+  "name": "Australia",
+  "page": "https://autoexport.jp/tools/import-rules/australia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/australia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "import-approval",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Import approval before the car leaves",
+      "text": "The department has to approve the import before the car is shipped. Without an approval, customs does not clear the car and it may have to be exported or destroyed.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle",
+          "publisher": "Australian Border Force",
+          "url": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "How to import your older vehicle, 25 years or older",
+          "publisher": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+          "url": "https://www.infrastructure.gov.au/department/media/news/how-import-your-older-vehicle-25-years-or-older",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/australia"
+    },
+    {
+      "id": "older-vehicle",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Approved as an older vehicle",
+      "text": "A vehicle built more than 25 years ago can be approved as an older vehicle. If only the year is known, it counts as built in December. A significant modification has to be more than 25 years old too.",
+      "appliesTo": "25 years old or more on arrival",
+      "when": {
+        "age": {
+          "from": 25,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "How to import your older vehicle, 25 years or older",
+          "publisher": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+          "url": "https://www.infrastructure.gov.au/department/media/news/how-import-your-older-vehicle-25-years-or-older",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/australia"
+    },
+    {
+      "id": "specialist-scheme",
+      "kind": "permit",
+      "stage": "before-shipping",
+      "title": "Under 25 years: only through an approved scheme",
+      "text": "A newer car needs a scheme that fits it. For specialist and enthusiast vehicles, the model has to be on the SEVs Register, and a registered automotive workshop modifies the car to an approved Model Report.",
+      "appliesTo": "Under 25 years old on arrival",
+      "when": {
+        "age": {
+          "under": 25,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Guide to specialist and enthusiast vehicles",
+          "publisher": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+          "url": "https://www.infrastructure.gov.au/sites/default/files/documents/Guide-to-specialist-and-enthusiast-vehicles-April2024.pdf",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Importing a motor vehicle",
+          "publisher": "Australian Border Force",
+          "url": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/australia"
+    },
+    {
+      "id": "structure-limits",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Under 25 years: limits for damage to the structure",
+      "text": "A car modified in a workshop is verified before it can be registered. Dents in the structure may be up to 25 mm deep, and matching diagonals of the body may differ by up to 10 mm. Where the gaps between panels vary by more than 5 mm, the diagonals may differ by 5 mm at most. A split seam or a failed spot weld is not accepted. Repaired structural parts have to be new parts of the original specification, fitted without cutting or welding.",
+      "appliesTo": "Under 25 years old on arrival",
+      "when": {
+        "age": {
+          "under": 25,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Road Vehicle Standards (Limit of Acceptable Damage or Corrosion) Determination 2021",
+          "publisher": "Australian Government",
+          "url": "https://legislation.gov.au/F2021L00823/asmade/2021-06-24/text/original/pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/australia"
+    },
+    {
+      "id": "duty-gst",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Duty and tax",
+      "text": "Customs duty, GST and, where it applies, luxury car tax are paid before the car is released.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Importing a motor vehicle",
+          "publisher": "Australian Border Force",
+          "url": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/australia"
+    }
+  ],
+  "changes": []
+}

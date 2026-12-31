@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please credit the data as "Import rules: autoexport.jp" with a link to https://autoexport.jp/tools/import-rules.
+title: Used car import rules by country
+type: dataset
+authors:
+  - name: autoexport.jp
+    website: https://autoexport.jp
+url: https://autoexport.jp/tools/import-rules
+license: CC-BY-4.0
+date-released: 2026-12-28

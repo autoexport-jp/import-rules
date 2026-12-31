@@ -1,0 +1,192 @@
+{
+  "id": "cyprus",
+  "name": "Cyprus",
+  "page": "https://autoexport.jp/tools/import-rules/cyprus",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/cyprus",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "rules": [
+    {
+      "id": "five-years",
+      "kind": "limit",
+      "title": "Up to 5 years old",
+      "text": "A used car from outside the EU can be registered only if it is not more than 5 years old on the day it arrives in Cyprus, counted from its first registration.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Under 5 years old on arrival",
+      "require": {
+        "age": {
+          "under": 5,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Motor Vehicles and Road Transport Regulations, regulations 4 and 54",
+          "publisher": "Republic of Cyprus",
+          "url": "https://www.businessincyprus.gov.cy/wp-content/uploads/2020/07/The-Motor-Vehicles-and-Road-Transport-Regulations-of-1984-as-last-amended-P.I.-66-1984-see-Regulation-50C-GR-1.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "A left-hand drive car cannot be registered or driven in Cyprus, with a few exceptions such as cars for disabled drivers.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Motor Vehicles and Road Transport Regulations, regulations 4 and 54",
+          "publisher": "Republic of Cyprus",
+          "url": "https://www.businessincyprus.gov.cy/wp-content/uploads/2020/07/The-Motor-Vehicles-and-Road-Transport-Regulations-of-1984-as-last-amended-P.I.-66-1984-see-Regulation-50C-GR-1.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "customs-papers",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Customs papers",
+      "text": "The customs declaration goes with the invoice, the bill of lading, proof of freight and insurance, and the original registration certificate.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Motor vehicles: duties and taxes",
+          "publisher": "Department of Customs and Excise",
+          "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/E7F318AF04596B09C22586D50031D0F5",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "vat",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "VAT 19%",
+      "text": "VAT of 19% is charged on the customs value plus the duty. There is no excise duty on cars.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Motor vehicles: duties and taxes",
+          "publisher": "Department of Customs and Excise",
+          "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/E7F318AF04596B09C22586D50031D0F5",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "authorised-importer",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Registration by an authorised importer",
+      "text": "A used car from outside the EU is registered online by an importer authorised in Cyprus.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "title": "Registering a vehicle",
+          "publisher": "Road Transport Department",
+          "url": "https://www.gov.cy/mtcw-rtd/en/documents/rtd-department-general-information-single-digital-gateway/rtd-department-registering-a-vehicle/",
+          "checked": "2026-12-28"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "recall-check",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Recall check",
+      "text": "Before registration the importer checks whether the car has an open recall, and files form T.O.M. 370.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Regulations P.I. 38/2025 on vehicle recalls",
+          "publisher": "Republic of Cyprus",
+          "url": "https://www.cylaw.org/KDP/data/2025_1_38.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    },
+    {
+      "id": "single-vehicle-approval",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Single vehicle approval",
+      "text": "A car without a European whole vehicle type approval needs a Cyprus single vehicle approval before it is registered.",
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "title": "Registering a vehicle",
+          "publisher": "Road Transport Department",
+          "url": "https://www.gov.cy/mtcw-rtd/en/documents/rtd-department-general-information-single-digital-gateway/rtd-department-registering-a-vehicle/",
+          "checked": "2026-12-28"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/cyprus"
+    }
+  ],
+  "changes": []
+}

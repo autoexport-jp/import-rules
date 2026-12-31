@@ -1,0 +1,98 @@
+{
+  "id": "bahamas",
+  "name": "Bahamas",
+  "page": "https://autoexport.jp/tools/import-rules/bahamas",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/bahamas",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "ten-years",
+      "kind": "limit",
+      "title": "Cars: no more than 10 years old",
+      "text": "A car, motorcycle or light commercial vehicle must not be over 10 years old to get the certificate it needs for entry.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Under 10 years old on arrival",
+      "require": {
+        "age": {
+          "under": 10,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Public notice: pre-shipment verification of conformity programme",
+          "publisher": "Bahamas Trade Info",
+          "url": "https://www.bahamastradeinfo.gov.bs/?p=79117",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bahamas"
+    },
+    {
+      "id": "commercial-age",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Commercial vehicles",
+      "text": "A commercial vehicle over 3,000 kg must not be over 12 years old. A light commercial vehicle must not be over 10.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Public notice: pre-shipment verification of conformity programme",
+          "publisher": "Bahamas Trade Info",
+          "url": "https://www.bahamastradeinfo.gov.bs/?p=79117",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bahamas"
+    },
+    {
+      "id": "eaa-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Certificate of Conformity from EAA",
+      "text": "EAA Company Limited inspects the vehicle in Japan before shipping: roadworthiness, exhaust emissions and radiation. A vehicle shipped without the certificate is refused entry and has to be re-exported.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Public notice: pre-shipment verification of conformity programme",
+          "publisher": "Bahamas Trade Info",
+          "url": "https://www.bahamastradeinfo.gov.bs/?p=79117",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Questions about the pre-shipment inspection of used vehicles",
+          "publisher": "Bahamas Trade Info",
+          "url": "https://www.bahamastradeinfo.gov.bs/?p=80007",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bahamas"
+    }
+  ],
+  "changes": []
+}

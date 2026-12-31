@@ -1,0 +1,112 @@
+{
+  "id": "united-states",
+  "name": "United States",
+  "page": "https://autoexport.jp/tools/import-rules/united-states",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/united-states",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "registered-importer",
+      "kind": "permit",
+      "stage": "before-shipping",
+      "title": "Under 25 years: only through a registered importer",
+      "text": "A car not built to US safety standards can come in only if its model has been found eligible. A DOT-registered importer brings it up to the standards, and a bond of 1.5 times its dutiable value is posted.",
+      "appliesTo": "Under 25 years old on arrival",
+      "when": {
+        "age": {
+          "under": 25,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Importation and Certification FAQs",
+          "publisher": "National Highway Traffic Safety Administration",
+          "url": "https://www.nhtsa.gov/importing-vehicle/importation-and-certification-faqs",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Importing a Motor Vehicle",
+          "publisher": "U.S. Customs and Border Protection",
+          "url": "https://www.cbp.gov/trade/basic-import-export/importing-car",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-states"
+    },
+    {
+      "id": "twenty-five-years",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Exempt from the safety standards",
+      "text": "A vehicle at least 25 years old may be imported whether or not it meets the US safety standards. The age is counted from the date it was made.",
+      "appliesTo": "25 years old or more on arrival",
+      "when": {
+        "age": {
+          "from": 25,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Importation and Certification FAQs",
+          "publisher": "National Highway Traffic Safety Administration",
+          "url": "https://www.nhtsa.gov/importing-vehicle/importation-and-certification-faqs",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-states"
+    },
+    {
+      "id": "emissions",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Exhaust emissions",
+      "text": "A vehicle over 21 years old with its original engine, or an identical one, is exempt. Any other vehicle that does not meet the US rules has to go through an Independent Commercial Importer ICI.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Learn About Importing Vehicles and Engines",
+          "publisher": "U.S. Environmental Protection Agency",
+          "url": "https://www.epa.gov/importing-vehicles-and-engines/learn-about-importing-vehicles-and-engines",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-states"
+    },
+    {
+      "id": "entry-forms",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Entry documents",
+      "text": "Customs clears the car on the original bill of lading, the bill of sale, the foreign registration, EPA form 3520-1 and DOT form HS-7.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Importing a Motor Vehicle",
+          "publisher": "U.S. Customs and Border Protection",
+          "url": "https://www.cbp.gov/trade/basic-import-export/importing-car",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-states"
+    }
+  ],
+  "changes": []
+}

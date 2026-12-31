@@ -1,0 +1,72 @@
+{
+  "id": "pakistan",
+  "name": "Pakistan",
+  "page": "https://autoexport.jp/tools/import-rules/pakistan",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/pakistan",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "quality-standards",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Safety, environmental and quality standards",
+      "text": "Companies may import used vehicles for sale. The vehicles have to meet the environmental, safety and quality standards set through the Engineering Development Board EDB and carry its certification.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "S.R.O. 1895(I)/2025, commercial import of used vehicles",
+          "publisher": "Ministry of Commerce",
+          "url": "https://www.commerce.gov.pk/wp-content/uploads/2025/09/SRO_1895_2025.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/pakistan"
+    },
+    {
+      "id": "age-limit-ended",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Age limit until 30 June 2026",
+      "text": "The order of September 2025 limited commercial imports to vehicles under 5 years old until 30 June 2026.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "S.R.O. 1895(I)/2025, commercial import of used vehicles",
+          "publisher": "Ministry of Commerce",
+          "url": "https://www.commerce.gov.pk/wp-content/uploads/2025/09/SRO_1895_2025.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/pakistan"
+    },
+    {
+      "id": "regulatory-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Regulatory duty of 30%",
+      "text": "A commercial import of a used vehicle pays a regulatory duty of 30%, in addition to the other duties.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "S.R.O. 1065(I)/2026, regulatory duty on used vehicles",
+          "publisher": "Federal Board of Revenue",
+          "url": "https://download1.fbr.gov.pk/SROs/202663020651815SRO1065.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/pakistan"
+    }
+  ],
+  "changes": []
+}

@@ -1,0 +1,124 @@
+{
+  "id": "georgia",
+  "name": "Georgia",
+  "page": "https://autoexport.jp/tools/import-rules/georgia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/georgia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-24",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "excise-right-hand-drive",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Right-hand drive: three times the excise",
+      "text": "A right-hand drive car up to 6 years old pays 4.50 GEL for each cm³ of engine size, and an older one 13.50 GEL. An electric one pays 3,000 GEL. The age is the year of import minus the year of manufacture.",
+      "appliesTo": "Right-hand drive",
+      "when": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Amendment to the Tax Code of 1 April 2026",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/6826443",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Tax Code of Georgia",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/1043717",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/georgia"
+    },
+    {
+      "id": "excise-left-hand-drive",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Excise on left-hand drive",
+      "text": "A left-hand drive car up to 6 years old pays 1.50 GEL for each cm³ of engine size, and an older one 4.50 GEL. A hybrid up to 6 years old pays 60% less, and an electric car nothing. The age is the year of import minus the year of manufacture.",
+      "appliesTo": "Left-hand drive",
+      "when": {
+        "drive": [
+          "left"
+        ]
+      },
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Amendment to the Tax Code of 1 April 2026",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/6826443",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Tax Code of Georgia",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/1043717",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/georgia"
+    },
+    {
+      "id": "import-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Import duty, and no VAT",
+      "text": "Import duty is 0.05 GEL for each cm³ of engine size, plus 5% of that amount for each year in use. An electric car pays none. There is no VAT on the import of a car.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Tax Code of Georgia",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/1043717",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/georgia"
+    },
+    {
+      "id": "year-of-manufacture",
+      "kind": "requirement",
+      "stage": "registration",
+      "title": "Made in 2013 or later",
+      "text": "A car from Japan can be registered if it was made in 2013 or later. An older one needs a statement from the Ministry of Environmental Protection and Agriculture that its exhaust meets the Georgian limits.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Technical regulation on vehicle emissions, resolution No. 238 of 2023",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/5845990",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Amendment of 10 July 2024: list of countries",
+          "publisher": "Legislative Herald of Georgia",
+          "url": "https://matsne.gov.ge/ka/document/view/6221792",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/georgia"
+    }
+  ],
+  "changes": []
+}

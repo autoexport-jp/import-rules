@@ -1,0 +1,129 @@
+{
+  "id": "hong-kong",
+  "name": "Hong Kong",
+  "page": "https://autoexport.jp/tools/import-rules/hong-kong",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/hong-kong",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "An application to register a left-hand drive vehicle is not accepted unless there are special circumstances.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Guidelines for importation and registration of motor vehicles",
+          "publisher": "Transport Department",
+          "url": "https://td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/guidelines_for_importation_and_registration_of_mot",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/hong-kong"
+    },
+    {
+      "id": "emissions-noise",
+      "kind": "requirement",
+      "stage": "registration",
+      "title": "Exhaust and noise standards",
+      "text": "The vehicle has to meet Hong Kong’s exhaust and noise standards. The Environmental Protection Department approves it on the maker’s documents or a recognised laboratory’s report. Some classes of vehicle can be exempted.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Guidelines for importation and registration of motor vehicles",
+          "publisher": "Transport Department",
+          "url": "https://td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/guidelines_for_importation_and_registration_of_mot",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/hong-kong"
+    },
+    {
+      "id": "import-declaration",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Import declaration and import return",
+      "text": "An import declaration is filed within 14 days of import, and an import return on forms CED336 and CED336A within 30 days.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Guidelines for importation and registration of motor vehicles",
+          "publisher": "Transport Department",
+          "url": "https://td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/guidelines_for_importation_and_registration_of_mot",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/hong-kong"
+    },
+    {
+      "id": "vehicle-examination",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Vehicle examination",
+      "text": "The Transport Department examines the vehicle before its first registration. The approval letter for exhaust and noise is brought along.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Guidelines for importation and registration of motor vehicles",
+          "publisher": "Transport Department",
+          "url": "https://td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/guidelines_for_importation_and_registration_of_mot",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/hong-kong"
+    },
+    {
+      "id": "first-registration-tax",
+      "kind": "step",
+      "stage": "registration",
+      "topic": "tax",
+      "title": "First registration tax",
+      "text": "A private car is registered only after this tax is paid. It is charged on the taxable value in four steps, from 46% on the first part to 132% on the last.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-28",
+      "sources": [
+        {
+          "title": "Cap. 330, Schedule: Classes of Motor Vehicles and Rate of Tax",
+          "publisher": "Hong Kong e-Legislation",
+          "url": "https://www.elegislation.gov.hk/hk/cap330!en/sch0",
+          "checked": "2026-12-28"
+        },
+        {
+          "title": "Cap. 330, section 4E: Calculation of first registration tax and taxable value",
+          "publisher": "Hong Kong e-Legislation",
+          "url": "https://www.elegislation.gov.hk/hk/cap330!en/s4E",
+          "checked": "2026-12-28"
+        },
+        {
+          "title": "Cap. 330, section 4F: Payment of tax",
+          "publisher": "Hong Kong e-Legislation",
+          "url": "https://www.elegislation.gov.hk/hk/cap330!en/s4F",
+          "checked": "2026-12-28"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/hong-kong"
+    }
+  ],
+  "changes": []
+}

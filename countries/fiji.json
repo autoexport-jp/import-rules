@@ -1,0 +1,339 @@
+{
+  "id": "fiji",
+  "name": "Fiji",
+  "page": "https://autoexport.jp/tools/import-rules/fiji",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/fiji",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture",
+    "to": "shipment"
+  },
+  "rules": [
+    {
+      "id": "petrol-diesel-eight-years",
+      "kind": "limit",
+      "title": "Petrol and diesel: no more than 8 years old",
+      "text": "A petrol or diesel passenger car must be no more than 8 years from the year it was made. The year it is shipped counts.",
+      "appliesTo": "Passenger car, petrol or diesel",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "petrol",
+          "diesel"
+        ]
+      },
+      "requires": "Made no more than 8 years before the year of shipment",
+      "require": {
+        "age": {
+          "under": 9,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "hybrid-five-years",
+      "kind": "limit",
+      "title": "Hybrid: no more than 5 years old",
+      "text": "A hybrid passenger car must be no more than 5 years from the year it was made. The year it is shipped counts.",
+      "appliesTo": "Passenger car, hybrid",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "hybrid"
+        ]
+      },
+      "requires": "Made no more than 5 years before the year of shipment",
+      "require": {
+        "age": {
+          "under": 6,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "left-hand-approval",
+      "kind": "permit",
+      "stage": "before-shipping",
+      "title": "Left-hand drive needs approval",
+      "text": "Left-hand drive vehicles are prohibited unless the Land Transport Authority approves the import first.",
+      "appliesTo": "Left-hand drive",
+      "when": {
+        "drive": [
+          "left"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Motor vehicle import licence",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-license/motor-vehicle-import-licence/",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "import-licence",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Import licence before shipping",
+      "text": "The importer gets an import licence before the car is loaded. There is no fee. The application includes the export certificate and the JEVIC report. A car that does not qualify is sent back at the importer’s expense.",
+      "appliesTo": "Passenger car, petrol or diesel or hybrid",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "petrol",
+          "diesel",
+          "hybrid"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Motor vehicle import licence",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-license/motor-vehicle-import-licence/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "electric-cars",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Electric cars need no import licence",
+      "text": "New and used electric cars come in without an import licence.",
+      "appliesTo": "Passenger car, electric",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "electric"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Motor vehicle import licence",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-license/motor-vehicle-import-licence/",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "jevic-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "JEVIC inspection in Japan",
+      "text": "Vehicles from Japan are inspected by JEVIC before shipping.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Motor vehicle import licence",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-license/motor-vehicle-import-licence/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "euro-four",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Euro 4 emissions",
+      "text": "Petrol, diesel and hybrid cars have to meet Euro 4.",
+      "appliesTo": "Passenger car, petrol or diesel or hybrid",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "fuel": [
+          "petrol",
+          "diesel",
+          "hybrid"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "no-written-off",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "No written-off vehicles",
+      "text": "A vehicle that was written off may not be imported.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Motor vehicle import licence",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-license/motor-vehicle-import-licence/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "trucks-and-twin-cabs",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Trucks, buses and twin cabs",
+      "text": "Goods trucks, road tractors and buses for 16 people or more have to meet Euro 4 and have no age limit. Petrol and diesel twin cabs have to be no more than 8 years old.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    },
+    {
+      "id": "duty-vat",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Duty and 12.5% VAT",
+      "text": "Duty depends on the type, fuel, engine size and weight, and VAT is 12.5%. Petrol, diesel and hybrid cars above 2,500 cc also pay a luxury levy.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Customs questions: importing vehicles",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/?p=9584",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-01",
+      "added": "2026-12-23",
+      "title": "Fiji: from 2027, petrol and diesel cars of 2019 or later and hybrids of 2022 or later",
+      "text": "Cars of 2018 with a petrol or diesel engine and hybrids of 2021 have to leave Japan by 31 December 2026, with an import licence issued in 2026. Cars shipped after that day cannot get a licence and are sent back.",
+      "sources": [
+        {
+          "title": "Importation of used or reconditioned motor vehicles in 2027",
+          "publisher": "Fiji Revenue and Customs Service",
+          "url": "https://frcs.org.fj/public-notice/public-notice-importation-of-used-or-reconditioned-motor-vehicles-in-2027/",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/fiji"
+    }
+  ]
+}

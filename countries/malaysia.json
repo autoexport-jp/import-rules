@@ -1,0 +1,67 @@
+{
+  "id": "malaysia",
+  "name": "Malaysia",
+  "page": "https://autoexport.jp/tools/import-rules/malaysia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/malaysia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "one-to-five-years",
+      "kind": "limit",
+      "title": "Between 1 and 5 years old",
+      "text": "The permit for used vehicles covers those between 1 and 5 years old.",
+      "requires": "First registered no more than 5 years before the year of arrival, first registered at least 1 year before the year of arrival",
+      "require": {
+        "age": {
+          "from": 1,
+          "under": 6,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Open Approved Permit for motor vehicles",
+          "publisher": "Ministry of Investment, Trade and Industry",
+          "url": "https://www.miti.gov.my/index.php/pages/view/10020",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malaysia"
+    },
+    {
+      "id": "approved-permit",
+      "kind": "permit",
+      "stage": "before-shipping",
+      "title": "Approved Permit AP",
+      "text": "Every complete vehicle needs an AP, valid for 6 months. The Open AP for used vehicles is given to Sdn. Bhd. companies owned 100% by Bumiputera, with a paid-up capital of at least RM1,000,000.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Open Approved Permit for motor vehicles",
+          "publisher": "Ministry of Investment, Trade and Industry",
+          "url": "https://www.miti.gov.my/index.php/pages/view/10020",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Approved Permit: motor vehicles",
+          "publisher": "Ministry of Investment, Trade and Industry",
+          "url": "https://www.miti.gov.my/index.php/pages/view/10621",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/malaysia"
+    }
+  ],
+  "changes": []
+}

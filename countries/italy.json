@@ -1,0 +1,145 @@
+{
+  "id": "italy",
+  "name": "Italy",
+  "page": "https://autoexport.jp/tools/import-rules/italy",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/italy",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "rules": [
+    {
+      "id": "eu-rules",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "EU and Italian standards",
+      "text": "A vehicle from outside the EU has to meet all Italian and EU rules in force. Passenger cars have to conform to every EU type-approval directive.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "customs-proof",
+      "kind": "document",
+      "stage": "arrival",
+      "title": "Proof of customs clearance",
+      "text": "The customs bill or a customs certificate shows that the vehicle was imported.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Article 3.16",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-INIT/en/pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "vehicle-papers",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Origin or registration document",
+      "text": "An authenticated and legalised document: the maker’s certificate of origin or conformity, the registration certificate, or a certified copy of it with proof that the car was deregistered.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "technical-papers",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Technical documents",
+      "text": "The technical data of the vehicle and a declaration that it meets the EU rules on emissions, noise, steering, brakes, seat belts and impact.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "translation",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Translation into Italian",
+      "text": "Documents in other languages need a sworn translation into Italian. Originals and photocopies are both handed in.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    },
+    {
+      "id": "inspection",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Inspection and test",
+      "text": "The vehicle is always inspected and tested at the vehicle registration office UMC.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Veicoli provenienti da Paesi extra UE",
+          "publisher": "Motorizzazione Civile, Treviso",
+          "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato_0:download/114188/MODULI$0020INFORMATIVI$0020IMPORTATI.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/italy"
+    }
+  ],
+  "changes": []
+}

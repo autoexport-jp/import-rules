@@ -1,0 +1,94 @@
+{
+  "id": "tanzania",
+  "name": "Tanzania",
+  "page": "https://autoexport.jp/tools/import-rules/tanzania",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/tanzania",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "certificate-of-roadworthiness",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Certificate of Roadworthiness from EAA",
+      "text": "EAA Company Limited inspects used vehicles in Japan before shipping, on behalf of the Tanzania Bureau of Standards. The certificate is valid for 3 months from the day it is issued.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Guideline for the pre-shipment verification of conformity programme, 2025",
+          "publisher": "Tanzania Bureau of Standards",
+          "url": "https://www.tbs.go.tz/uploads/text-editor/files/GUIDELINE%20FOR%20PVOC%20PROGRAMME%20-%202025_1786358704.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/tanzania"
+    },
+    {
+      "id": "without-certificate",
+      "kind": "inspection",
+      "stage": "arrival",
+      "title": "Without the certificate: inspection and a penalty",
+      "text": "A vehicle that arrives without the certificate is inspected at the port, with a penalty of 15% of the invoice value. If it fails, the importer has 21 days to repair it and present it again. A vehicle that cannot be repaired is returned or destroyed at the importer’s expense.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Penalty for uninspected used motor vehicles, 2025",
+          "publisher": "Tanzania Bureau of Standards",
+          "url": "https://www.tbs.go.tz/uploads/text-editor/files/PENALTY%20FOR%20UN-INSPECTED%20USED%20MOTOR%20VEHICLES%20REGULATED%20UNDER%20PVOC%20PROGRAMME%20-%202025_1786359542.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/tanzania"
+    },
+    {
+      "id": "excise-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "More excise duty from 8 years old",
+      "text": "Excise duty depends on the engine size. A used passenger car pays an extra 18% from 8 years old, 35% over 10 years and 40% over 20 years.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "The Finance Act, 2026",
+          "publisher": "Tanzania Revenue Authority",
+          "url": "https://www.tra.go.tz/images/uploads/acts/THE_FINANCE_ACT,_2026.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/tanzania"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-07-01",
+      "added": "2026-12-25",
+      "title": "Tanzania: more excise duty on older cars",
+      "text": "Since 1 July 2026 a used passenger car pays an extra excise duty of 18% from 8 years old, 35% over 10 years and 40% over 20 years.",
+      "sources": [
+        {
+          "title": "The Finance Act, 2026",
+          "publisher": "Tanzania Revenue Authority",
+          "url": "https://www.tra.go.tz/images/uploads/acts/THE_FINANCE_ACT,_2026.pdf",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/tanzania"
+    }
+  ]
+}

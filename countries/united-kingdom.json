@@ -1,0 +1,230 @@
+{
+  "id": "united-kingdom",
+  "name": "United Kingdom",
+  "page": "https://autoexport.jp/tools/import-rules/united-kingdom",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/united-kingdom",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-19",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "tell-hmrc",
+      "kind": "step",
+      "stage": "arrival",
+      "title": "Tell HMRC within 14 days",
+      "text": "HMRC must be told within 14 days that the vehicle has arrived in the UK.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Importing vehicles into the UK: how to import a vehicle",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/importing-vehicles-into-the-uk/how-to-import-a-vehicle",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "vat-and-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Pay VAT and customs duty",
+      "text": "VAT is charged on the total cost of the vehicle, including delivery and customs duty. Customs duty applies to vehicles from outside the UK. Rates depend on the type of vehicle.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Importing vehicles into the UK: paying VAT and duty",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/importing-vehicles-into-the-uk/paying-vat-and-duty",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the UK-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "UK Integrated Online Tariff: used cars, commodity 8703239090",
+          "publisher": "GOV.UK",
+          "url": "https://www.trade-tariff.service.gov.uk/commodities/8703239090",
+          "checked": "2026-12-25"
+        },
+        {
+          "title": "Trade with Japan: UK-Japan Comprehensive Economic Partnership Agreement",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "collectors-item",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "5% import VAT on collectors’ cars",
+      "text": "A car at least 30 years old in its original state can be classed as a collectors’ item, with 5% import VAT. It also has to be rare, of high value and of historical interest, not normally used for transport, and traded outside the normal market for similar cars. HMRC recommends an Advance Tariff Ruling before the car is imported.",
+      "appliesTo": "Passenger car, 30 years old or more on arrival",
+      "when": {
+        "use": [
+          "passenger"
+        ],
+        "age": {
+          "from": 30,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "title": "How to value goods for import VAT",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/how-to-value-goods-for-import-vat",
+          "checked": "2026-12-26"
+        },
+        {
+          "title": "Classifying vehicles",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/classifying-vehicles",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "individual-vehicle-approval",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Individual Vehicle Approval IVA",
+      "text": "Cars with up to 8 passenger seats and goods vehicles up to 3,500 kg need vehicle approval until they are over 10 years old. DVSA tests the vehicle at a test centre and issues the certificate needed for registration.",
+      "appliesTo": "Under 10 years old on arrival",
+      "when": {
+        "age": {
+          "under": 10,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Vehicle approval: individual vehicle approval",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/vehicle-approval/individual-vehicle-approval",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Vehicle approval: exemptions from vehicle approval",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/vehicle-approval/exemptions-from-vehicle-approval",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "approval-exempt",
+      "kind": "note",
+      "stage": "registration",
+      "title": "No vehicle approval needed",
+      "text": "Cars with up to 8 passenger seats and goods vehicles up to 3,500 kg that are over 10 years old do not need vehicle approval.",
+      "appliesTo": "10 years old or more on arrival",
+      "when": {
+        "age": {
+          "from": 10,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Vehicle approval: exemptions from vehicle approval",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/vehicle-approval/exemptions-from-vehicle-approval",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "beyond-repair",
+      "kind": "requirement",
+      "stage": "registration",
+      "title": "No registration for a car beyond repair",
+      "text": "A vehicle that cannot be repaired is not registered, and the VAT, duty and approval fees already paid are not refunded. Any other damaged or salvaged vehicle needs evidence from the registration authority of the country it comes from that it is not seriously damaged. The DVLA may also ask for Individual Vehicle Approval IVA, give the vehicle a Q number or mark its log book.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Importing vehicles into the UK: importing a damaged or salvaged vehicle",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/importing-vehicles-into-the-uk/import-damaged-salvaged",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "register-dvla",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Register and tax with DVLA on form V55/5",
+      "text": "An imported vehicle is registered and taxed with DVLA on form V55/5. DVLA issues the registration number for the number plates.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Register a used vehicle for the first time with form V55/5",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/register-a-used-vehicle-for-the-first-time-v555",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Importing vehicles into the UK: how to import a vehicle",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/importing-vehicles-into-the-uk/how-to-import-a-vehicle",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    },
+    {
+      "id": "insurance",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Insure before driving",
+      "text": "The vehicle must be insured before it is driven on UK roads.",
+      "checked": "2026-12-19",
+      "sources": [
+        {
+          "title": "Importing vehicles into the UK: how to import a vehicle",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/importing-vehicles-into-the-uk/how-to-import-a-vehicle",
+          "checked": "2026-12-19"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/united-kingdom"
+    }
+  ],
+  "changes": []
+}

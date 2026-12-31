@@ -1,0 +1,105 @@
+{
+  "id": "zambia",
+  "name": "Zambia",
+  "page": "https://autoexport.jp/tools/import-rules/zambia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/zambia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-24",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "rules": [
+    {
+      "id": "roadworthiness-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Roadworthiness inspection in Japan",
+      "text": "Every used vehicle is inspected before export by an agent appointed by the Zambia Compulsory Standards Agency ZCSA, against the standard ZS 560.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Clearance of imported used vehicles",
+          "publisher": "Zambia Compulsory Standards Agency",
+          "url": "https://www.zcsa.org.zm/index.php/clearance-of-imported-used-vehicles/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/zambia"
+    },
+    {
+      "id": "without-inspection",
+      "kind": "inspection",
+      "stage": "arrival",
+      "title": "Without the inspection: a penalty",
+      "text": "A vehicle that was not inspected before export pays a penalty that depends on its size.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Clearance of imported used vehicles",
+          "publisher": "Zambia Compulsory Standards Agency",
+          "url": "https://www.zcsa.org.zm/index.php/clearance-of-imported-used-vehicles/",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/zambia"
+    },
+    {
+      "id": "fixed-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Fixed duty by age and engine size",
+      "text": "Customs duty and excise on a used car are fixed amounts in kwacha. They depend on the body type, the engine size and the age: 2 to 5 years, or 5 years and older.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Customs and Excise (Amendment) (No. 2) Act No. 18 of 2025",
+          "publisher": "Parliament of Zambia",
+          "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2018%20oF%202025,%20The%20Custom%20And%20%20Excise%20(Amendment)%20(No.%202)%20Act.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/zambia"
+    },
+    {
+      "id": "interpol-check",
+      "kind": "step",
+      "stage": "arrival",
+      "title": "Interpol check",
+      "text": "The car is declared to customs at the port of entry and checked by Interpol. Where the Interpol office is far from the port of entry, the check is done within 30 days of the declaration.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Road Traffic Act No. 11 of 2002",
+          "publisher": "Road Transport and Safety Agency",
+          "url": "https://www.rtsa.org.zm/wp-content/uploads/2019/09/The-Road-Traffic-Act-No-11-of-2002.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/zambia"
+    },
+    {
+      "id": "clearance-certificate",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Customs Clearance Certificate",
+      "text": "The Customs Clearance Certificate is needed to register the car.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Road Traffic Act No. 11 of 2002",
+          "publisher": "Road Transport and Safety Agency",
+          "url": "https://www.rtsa.org.zm/wp-content/uploads/2019/09/The-Road-Traffic-Act-No-11-of-2002.pdf",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/zambia"
+    }
+  ],
+  "changes": []
+}

@@ -1,0 +1,154 @@
+{
+  "id": "mongolia",
+  "name": "Mongolia",
+  "page": "https://autoexport.jp/tools/import-rules/mongolia",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/mongolia",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-24",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture"
+  },
+  "rules": [
+    {
+      "id": "pre-export-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Inspection before export, for Ulaanbaatar",
+      "text": "A car that will be registered in Ulaanbaatar needs a technical inspection before export.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Criteria for number plates in Ulaanbaatar, order A/1348 of 2024",
+          "publisher": "Governor of the Capital City",
+          "url": "https://legalinfo.mn/mn/detail?lawId=17142129367341",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    },
+    {
+      "id": "excise",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "Excise by engine size and age",
+      "text": "Excise is a fixed amount that rises with the engine size and the years since manufacture. A car of 1,501 to 2,500 cc pays 2,300,000 tugrik up to 3 years, and 11,700,000 tugrik from 10 years. Hybrid and electric cars pay at most 50%. The part of the customs value above 360,000,000 tugrik pays another 33%.",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "title": "Law on Excise Tax, article 6",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail/434",
+          "checked": "2026-12-25"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    },
+    {
+      "id": "technical-inspection",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Technical inspection",
+      "text": "A used car is inspected after it arrives. It gets number plates only when it meets the Mongolian standard.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Law on Road Traffic Safety, article 21",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail?lawId=11224",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Law on Auto Transport, articles 17 and 17¹",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail?lawId=29",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    },
+    {
+      "id": "prompt-registration",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Registration within 72 hours",
+      "text": "The owner registers the car within 72 hours of taking ownership.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Law on Auto Transport, articles 17 and 17¹",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail?lawId=29",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    },
+    {
+      "id": "ulaanbaatar-plates",
+      "kind": "requirement",
+      "stage": "registration",
+      "title": "Ulaanbaatar: under 10 years and Euro 4",
+      "text": "The capital gives a limited number of plates. The car has to be made within the last 10 years and meet Euro 4 or higher, and the owner has to be a resident or a company registered in the city.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Criteria for number plates in Ulaanbaatar, order A/1348 of 2024",
+          "publisher": "Governor of the Capital City",
+          "url": "https://legalinfo.mn/mn/detail?lawId=17142129367341",
+          "checked": "2026-12-24"
+        },
+        {
+          "title": "Law on Auto Transport, articles 17 and 17¹",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail?lawId=29",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    },
+    {
+      "id": "ulaanbaatar-order",
+      "kind": "note",
+      "stage": "registration",
+      "title": "Order of the plates in Ulaanbaatar",
+      "text": "Hybrid and electric cars come before petrol and diesel, newer cars before older ones, and left-hand drive before right-hand drive.",
+      "checked": "2026-12-24",
+      "sources": [
+        {
+          "title": "Criteria for number plates in Ulaanbaatar, order A/1348 of 2024",
+          "publisher": "Governor of the Capital City",
+          "url": "https://legalinfo.mn/mn/detail?lawId=17142129367341",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2030-06-01",
+      "added": "2026-12-24",
+      "title": "Mongolia: right-hand drive imports end on 1 June 2030",
+      "text": "From 1 June 2030 a right-hand drive vehicle may not be imported into Mongolia for use on the road.",
+      "sources": [
+        {
+          "title": "Law on Road Traffic Safety, article 21",
+          "publisher": "Legal Information System of Mongolia",
+          "url": "https://legalinfo.mn/mn/detail?lawId=11224",
+          "checked": "2026-12-24"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mongolia"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "page": "https://autoexport.jp/tools/import-rules/singapore",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/singapore",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "ageCounted": {
+    "to": "registration"
+  },
+  "rules": [
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "Only right-hand drive vehicles can be registered.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Procedures on Importation and Registration of a Goods Vehicle in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Goods_Vehicle.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "three-years",
+      "kind": "limit",
+      "title": "No more than 3 years old",
+      "text": "A used vehicle must not be more than 3 years old on the day it is registered in Singapore. The age is counted from its first registration abroad.",
+      "requires": "Under 3 years old at registration",
+      "require": {
+        "age": {
+          "under": 3,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Procedures on Importation and Registration of a Goods Vehicle in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Goods_Vehicle.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "application-deadline",
+      "kind": "limit",
+      "title": "Application at least 3 months before the vehicle turns 3",
+      "text": "The approval application VITAS has to be submitted at least 3 months before the vehicle turns 3 years old.",
+      "requires": "Under 3 years old at registration",
+      "require": {
+        "age": {
+          "under": 3,
+          "ahead": 3,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Procedures on Importation and Registration of a Goods Vehicle in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Goods_Vehicle.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "diesel-cars",
+      "kind": "limit",
+      "title": "No plain diesel cars",
+      "text": "Since 1 January 2025 a diesel car can be registered only if it is a diesel-electric hybrid or plug-in hybrid.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Petrol or hybrid or electric",
+      "require": {
+        "fuel": [
+          "petrol",
+          "hybrid",
+          "electric"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "vitas",
+      "kind": "step",
+      "stage": "before-shipping",
+      "title": "Approval application VITAS",
+      "text": "The importer applies to the LTA through VITAS at least 3 months before the vehicle turns 3 years old. The fee is S$274.68.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Procedures on Importation and Registration of a Goods Vehicle in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Goods_Vehicle.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "emission-test",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Exhaust emission test",
+      "text": "A laboratory recognised by the authorities tests the exhaust emissions. After a test abroad, the vehicle has to be imported within 3 months of the certificate.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Procedures on Importation and Registration of a Goods Vehicle in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Goods_Vehicle.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    },
+    {
+      "id": "used-car-surcharge",
+      "kind": "step",
+      "stage": "registration",
+      "topic": "tax",
+      "title": "Used car surcharge",
+      "text": "A surcharge of S$10,000 is paid when an imported used car is registered.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Procedures on Importation and Registration of a Car in Singapore",
+          "publisher": "Land Transport Authority",
+          "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/singapore"
+    }
+  ],
+  "changes": []
+}

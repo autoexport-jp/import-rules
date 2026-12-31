@@ -1,0 +1,142 @@
+{
+  "id": "ireland",
+  "name": "Ireland",
+  "page": "https://autoexport.jp/tools/import-rules/ireland",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/ireland",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "rules": [
+    {
+      "id": "vat-and-duty",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "VAT and customs duty",
+      "text": "VAT and customs duty are paid before customs releases a vehicle from outside the EU. Keep the proof of payment for the registration.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Vehicle Registration Tax Manual, Section 1A",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/tax-professionals/tdm/vehicle-registration-tax/vrt-manual-section-01a.pdf",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    },
+    {
+      "id": "duty-japanese-origin",
+      "kind": "step",
+      "stage": "arrival",
+      "topic": "tax",
+      "title": "0% duty on cars of Japanese origin",
+      "text": "A car that qualifies as Japanese under the EU-Japan agreement has been free of customs duty since 1 February 2026. The buyer claims it with a statement on origin made out by the exporter in Japan, or with documents that prove the origin. Any other car pays 10%.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "EU-Japan Economic Partnership Agreement, Annex 2-A",
+          "publisher": "Council of the EU",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-7965-2018-ADD-1/en/pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "EU-Japan preferential origin",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/customs/businesses/origin/eu-japan-preferential-origin.aspx",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    },
+    {
+      "id": "registration-papers",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Papers for registration",
+      "text": "The Japanese registration or deregistration certificate, confirmation of the CO2 and NOx emissions when the vehicle was made, the invoice and the customs declaration number MRN. Registration is refused without the certificate.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Procedure at the NCTS centre",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/vrt/vehicle-registration-tax/procedure-at-ncts-centre.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    },
+    {
+      "id": "translations-and-emissions",
+      "kind": "document",
+      "stage": "registration",
+      "title": "Translations and emissions",
+      "text": "The Japanese papers need certified English translations. Without proof of the CO2 and NOx emissions, the registration tax is charged at the highest rates.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Vehicle registration, frequently asked questions",
+          "publisher": "NCTS",
+          "url": "https://www.ncts.ie/vrtfaq/",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Vehicle Registration Tax Manual, Section 1",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/tax-professionals/tdm/vehicle-registration-tax/vrt-manual-section-01.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    },
+    {
+      "id": "ncts-examination",
+      "kind": "inspection",
+      "stage": "registration",
+      "title": "Examination at an NCTS centre",
+      "text": "The National Car Testing Service NCTS checks the vehicle against its papers. The tax is paid there and the registration number is issued.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Procedure at the NCTS centre",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/vrt/vehicle-registration-tax/procedure-at-ncts-centre.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    },
+    {
+      "id": "register-thirty-days",
+      "kind": "step",
+      "stage": "registration",
+      "title": "Registration within 30 days",
+      "text": "The vehicle is registered within 30 days of entering the country.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Registration of imported used vehicles",
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/en/vrt/registration-of-imported-used-vehicles/index.aspx",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/ireland"
+    }
+  ],
+  "changes": []
+}

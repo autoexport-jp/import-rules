@@ -1,0 +1,202 @@
+{
+  "name": "used-car-import-rules",
+  "title": "Used car import rules by country",
+  "homepage": "https://autoexport.jp/tools/import-rules",
+  "version": "2026-12-28",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "autoexport.jp",
+      "path": "https://autoexport.jp/tools/import-rules"
+    }
+  ],
+  "resources": [
+    {
+      "name": "rules",
+      "path": "rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Every rule, one row each",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_id",
+            "type": "string",
+            "description": "Country id, also the name of its file in countries/"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English"
+          },
+          {
+            "name": "rule_id",
+            "type": "string",
+            "description": "Rule id, unique within the country"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "limit, permit, requirement, inspection, document, step or note"
+          },
+          {
+            "name": "stage",
+            "type": "string",
+            "description": "before-shipping, arrival or registration; empty for a limit"
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "tax for a rule about duty or tax, otherwise empty"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Short name of the rule"
+          },
+          {
+            "name": "text",
+            "type": "string",
+            "description": "The rule in full sentences"
+          },
+          {
+            "name": "applies_to",
+            "type": "string",
+            "description": "The cars the rule is limited to; empty when it applies to all"
+          },
+          {
+            "name": "requires",
+            "type": "string",
+            "description": "What a limit demands of the car"
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "The oldest day on which one of its sources was read and confirmed"
+          },
+          {
+            "name": "source_titles",
+            "type": "string",
+            "description": "Titles of the official sources, separated by \" | \""
+          },
+          {
+            "name": "source_urls",
+            "type": "string",
+            "description": "Addresses of the official sources, separated by \" | \""
+          },
+          {
+            "name": "page",
+            "type": "string",
+            "description": "The page of the country on autoexport.jp"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sources",
+      "path": "sources.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Every official source, with the day it was checked",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_id",
+            "type": "string",
+            "description": "Country id"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English"
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source id, unique within the country"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title of the official page or document"
+          },
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "The authority that publishes it"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Its address"
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "The day it was read and the rules were confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "changes",
+      "path": "changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Dated changes of the rules",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_id",
+            "type": "string",
+            "description": "Country id"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name in English"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "The day the change applies from"
+          },
+          {
+            "name": "added",
+            "type": "date",
+            "description": "The day it was published on autoexport.jp"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Short name of the change"
+          },
+          {
+            "name": "text",
+            "type": "string",
+            "description": "The change in full sentences"
+          },
+          {
+            "name": "source_urls",
+            "type": "string",
+            "description": "Addresses of the official sources, separated by \" | \""
+          },
+          {
+            "name": "page",
+            "type": "string",
+            "description": "The page of the country on autoexport.jp"
+          }
+        ]
+      }
+    }
+  ]
+}

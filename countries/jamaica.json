@@ -1,0 +1,160 @@
+{
+  "id": "jamaica",
+  "name": "Jamaica",
+  "page": "https://autoexport.jp/tools/import-rules/jamaica",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/jamaica",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "from": "model-year"
+  },
+  "rules": [
+    {
+      "id": "six-years",
+      "kind": "limit",
+      "title": "Cars: no more than 6 years old",
+      "text": "Motor cars must not be more than 6 years old when imported. The model year counts.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Model year no more than 6 years before the year of arrival",
+      "require": {
+        "age": {
+          "under": 7,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Motor vehicle imports",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/MV_General.php",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Motor Vehicle Import Policy",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/document/legal/Legal_MV_Policy.pdf",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    },
+    {
+      "id": "commercial-age",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Commercial vehicles",
+      "text": "The age limit is 6 to 10 years for light commercial vehicles and 12 to 30 years for commercial vehicles, depending on the type.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Motor vehicle imports",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/MV_General.php",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    },
+    {
+      "id": "import-permit",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Import permit",
+      "text": "The importer gets an import permit from the Trade Board through JSWIFT. It has to be issued before the vehicle arrives.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Motor vehicle imports",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/MV_General.php",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    },
+    {
+      "id": "importer-limits",
+      "kind": "step",
+      "stage": "before-shipping",
+      "title": "How many vehicles you may import",
+      "text": "A private person may import 2 vehicles every 3 years, not both cars, and a company that is not a dealer up to 3 motor vehicles. Certified dealers have no limit.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Motor vehicle imports",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/MV_General.php",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Motor Vehicle Import Policy",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/document/legal/Legal_MV_Policy.pdf",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    },
+    {
+      "id": "pre-shipment-inspection",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Inspection in Japan",
+      "text": "Used vehicles are inspected and sanitised in Japan before shipping by Autoterminal Japan ATJ. The certificate is needed for the import permit. For dealers and companies it also states earlier structural or flood damage.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Motor vehicle imports",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/MV_General.php",
+          "checked": "2026-12-22"
+        },
+        {
+          "title": "Motor Vehicle Import Policy",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/document/legal/Legal_MV_Policy.pdf",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    },
+    {
+      "id": "no-damaged",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "No damaged vehicles",
+      "text": "A vehicle in a damaged or salvaged state may not be imported, whatever the extent of the damage. Damage that happened on the way counts too.",
+      "checked": "2026-12-26",
+      "sources": [
+        {
+          "title": "Motor Vehicle Import Policy",
+          "publisher": "Jamaica Trade Board",
+          "url": "https://www.tradeboard.gov.jm/ttbl/document/legal/Legal_MV_Policy.pdf",
+          "checked": "2026-12-26"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/jamaica"
+    }
+  ],
+  "changes": []
+}

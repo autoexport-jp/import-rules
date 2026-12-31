@@ -1,0 +1,272 @@
+{
+  "id": "mauritius",
+  "name": "Mauritius",
+  "page": "https://autoexport.jp/tools/import-rules/mauritius",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/mauritius",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-23",
+  "scope": {
+    "drive": [
+      "right",
+      "left"
+    ],
+    "use": [
+      "passenger"
+    ]
+  },
+  "ageCounted": {
+    "to": "shipment"
+  },
+  "rules": [
+    {
+      "id": "eighteen-months-four-years",
+      "kind": "limit",
+      "title": "Between 18 months and 4 years old when shipped",
+      "text": "A car has to be between 18 months and 4 years from its first registration on the day it is shipped. The first car a private person imports is exempt.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "requires": "Under 4 years old when shipped, 1.5 years old or more when shipped",
+      "require": {
+        "age": {
+          "from": 1.5,
+          "under": 4,
+          "basis": "months"
+        }
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "right-hand-drive",
+      "kind": "limit",
+      "title": "Right-hand drive only",
+      "text": "Only right-hand drive used vehicles may be imported.",
+      "requires": "Right-hand drive",
+      "require": {
+        "drive": [
+          "right"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "auction-sheet",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Auction sheet in English, grade 3.5 or higher",
+      "text": "A vehicle from Japan needs a certified true copy of its auction sheet in English, with a grade of at least 3.5, the name and number of the auction house, the date and the lot number.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "import-permit",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Import permit before shipping",
+      "text": "The importer applies for an import permit before the vehicle is shipped. It is valid for 12 months.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "inspection-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "Inspection certificate",
+      "text": "An authority recognised by the Ministry inspects the vehicle within 2 months before shipping. The certificate states that it is roadworthy and not stolen, and gives its auction grade.",
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "condition",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Condition of the car",
+      "text": "The car has to run well, be undamaged and keep its original chassis, without a bull bar. It has to have been first registered no later than the year after it was made.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "export-papers",
+      "kind": "document",
+      "stage": "before-shipping",
+      "title": "Export certificate and deregistration",
+      "text": "The car comes with its deregistration certificate and an export certificate from the Japanese authority. The bill of lading names the holder of the import permit as consignee.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "importer-limits",
+      "kind": "step",
+      "stage": "before-shipping",
+      "title": "How many cars a company may import",
+      "text": "Authorised dealers have no limit. Any other company or person may import one car every 5 years.",
+      "appliesTo": "Passenger car",
+      "when": {
+        "use": [
+          "passenger"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    },
+    {
+      "id": "other-vehicles",
+      "kind": "note",
+      "stage": "before-shipping",
+      "title": "Commercial vehicles",
+      "text": "Double cabs have to be between 18 months and 3 years old when shipped, vans no more than 4 years and trucks no more than 6 years.",
+      "appliesTo": "Commercial vehicle",
+      "when": {
+        "use": [
+          "commercial"
+        ]
+      },
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "title": "Consumer Protection (Control of Imports) Regulations 2017",
+          "publisher": "Government of Mauritius, World Trade Organization",
+          "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Consumer%20Protection%20Control%20of%20Imports%20Regulations%202017_11.08.2017.pdf",
+          "checked": "2026-12-23"
+        },
+        {
+          "title": "Control of Imports Regulations 2017, with later amendments",
+          "publisher": "Mauritius Chamber of Commerce and Industry",
+          "url": "https://www.mcci.org/media/225208/consumer-protection-control-of-imports-regulations-2017-updated.pdf",
+          "checked": "2026-12-23"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/mauritius"
+    }
+  ],
+  "changes": []
+}

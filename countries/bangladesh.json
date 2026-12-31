@@ -1,0 +1,122 @@
+{
+  "id": "bangladesh",
+  "name": "Bangladesh",
+  "page": "https://autoexport.jp/tools/import-rules/bangladesh",
+  "credit": "Import rules: autoexport.jp, https://autoexport.jp/tools/import-rules/bangladesh",
+  "license": "CC-BY-4.0",
+  "checked": "2026-12-22",
+  "scope": {
+    "drive": [
+      "right"
+    ],
+    "use": [
+      "passenger",
+      "commercial"
+    ]
+  },
+  "ageCounted": {
+    "from": "manufacture",
+    "to": "shipment"
+  },
+  "rules": [
+    {
+      "id": "five-years",
+      "kind": "limit",
+      "title": "No more than 5 years old when shipped",
+      "text": "A vehicle must not be more than 5 years old when it is shipped. The age is counted from 1 January of the year after the chassis was made.",
+      "requires": "Made no more than 5 years before the year of shipment",
+      "require": {
+        "age": {
+          "under": 6,
+          "basis": "calendar"
+        }
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Policy Order 2026–2029",
+          "publisher": "Ministry of Commerce",
+          "url": "https://mincom.gov.bd/pages/policies/import-policy-order-2026-2029-kwnpvf-6a8d0ccc1c79f3cb24defb56",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bangladesh"
+    },
+    {
+      "id": "made-in-japan",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Made in the country it is shipped from",
+      "text": "A used car is imported only from the country where it was made, so a car shipped from Japan has to be made in Japan. A car made elsewhere that was in personal use in Japan needs its registration certificate and the certificate of cancellation.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Policy Order 2026–2029",
+          "publisher": "Ministry of Commerce",
+          "url": "https://mincom.gov.bd/pages/policies/import-policy-order-2026-2029-kwnpvf-6a8d0ccc1c79f3cb24defb56",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bangladesh"
+    },
+    {
+      "id": "equipment",
+      "kind": "requirement",
+      "stage": "before-shipping",
+      "title": "Equipment",
+      "text": "Petrol cars need a catalytic converter and diesel cars a particulate filter. Seat belts are required, and the windscreen and the windows on both sides of the driver’s seat have to be clear.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Policy Order 2026–2029",
+          "publisher": "Ministry of Commerce",
+          "url": "https://mincom.gov.bd/pages/policies/import-policy-order-2026-2029-kwnpvf-6a8d0ccc1c79f3cb24defb56",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bangladesh"
+    },
+    {
+      "id": "used-electric",
+      "kind": "limit",
+      "title": "No used electric vehicles",
+      "text": "Used electric vehicles of any kind are on the list of banned imports.",
+      "requires": "Petrol or diesel or hybrid",
+      "require": {
+        "fuel": [
+          "petrol",
+          "diesel",
+          "hybrid"
+        ]
+      },
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Policy Order 2026–2029",
+          "publisher": "Ministry of Commerce",
+          "url": "https://mincom.gov.bd/pages/policies/import-policy-order-2026-2029-kwnpvf-6a8d0ccc1c79f3cb24defb56",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bangladesh"
+    },
+    {
+      "id": "jaai-certificate",
+      "kind": "inspection",
+      "stage": "before-shipping",
+      "title": "JAAI certificate",
+      "text": "A certificate from the Japan Auto Appraisal Institute JAAI with the age, model number and chassis number is handed in at customs assessment.",
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "title": "Import Policy Order 2026–2029",
+          "publisher": "Ministry of Commerce",
+          "url": "https://mincom.gov.bd/pages/policies/import-policy-order-2026-2029-kwnpvf-6a8d0ccc1c79f3cb24defb56",
+          "checked": "2026-12-22"
+        }
+      ],
+      "page": "https://autoexport.jp/tools/import-rules/bangladesh"
+    }
+  ],
+  "changes": []
+}
